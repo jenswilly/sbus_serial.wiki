@@ -25,7 +25,7 @@ This project is tested on the following setup:
 
 ## Hardware and wiring
 
-There is separate [page about the required hardware setup](Hardware.md).
+There is separate [page about the required hardware setup](Hardware).
 
 ## ROS
 The `sbus_serial` package contains two nodes: `sbus_serial_node` and `sbus_cmd_vel_node`. The first simply publishes SBUS data while the second subscribes to `/sbus` messages and publishes `Twist` messages on the `/output/sbus/cmd_vel` topic. 
