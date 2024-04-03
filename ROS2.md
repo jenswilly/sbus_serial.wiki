@@ -37,8 +37,7 @@ You can launch the nodes manually using `rosrun` or (recommended) using `roslaun
 ### Installation
 Clone the git repo (be sure to use the `ros2` branch) in your workspace source folder (e.g. `ros2_ws/src`) and run `colcon build` in the workspace directory.
 
-```
-#!bash
+```bash
 $ cd ros2_ws/src
 $ git clone git@bitbucket.org:jwrobotics/sbus_serial.git -b ros2
 $ colcon build
@@ -97,19 +96,16 @@ Ch1: 0992, Ch2: 0992, Ch3: 0173, Ch4: 0995, Ch5: 0172, Ch6: 1811, Ch7: 0992, Ch8
 ### Testing
 To verify the package is working, first make sure you have connected the receiver correctly (see [hardware setup](Hardware.md)) then run the following:
 
-```
-#!bash
+```bash
 $ roslaunch sbus_serial sbus_serial.launch
 ```
 This should start without any errors. Now run:
-```
-#!bash
+```bash
 $ rostopic echo /sbus
 ```
 And you should see dating beginning to stream at a rate of 5 Hz. Move the transmitter sticks and verify data is changing.  
 You can also do:
-```
-#!bash
+```bash
 $ rqt_plot /sbus/mappedChannels[0]
 ```
 … to plot the mapped value of channel 1 (which is at index 0 in the array). Channel mapping is by default from 0 to 1000. Set X and Y axes to suitable ranges and see the values change when you move the right transmitter stick left and right (assuming default TX setup).
@@ -147,22 +143,19 @@ Using the `ros-kinetic-turtlebot-gazebo` package and the `sbus_cmd_vel_node` you
 
 First, install the Turtlebot package if not already installed:
 
-```
-#!bash
+```bash
 $ sudo apt-get install ros-kinetic-turtlebot-gazebo
 ```
 
 Then launch the Turtlebot/Gazebo simulation:
 
-```
-#!bash
+```bash
 $ roslaunch turtlebot_gazebo turtlebot_world.launch
 ```
 
 This should bring up the Gazebo with the Turtlebot and some furniture. Now, in a different terminal, run the `sbus_cmd_vel_node`. The .launch file already remaps the output topic to `cmd_vel_mux/input/teleop` which the Turtlebot sim expects.
 
-```
-#!bash
+```bash
 $ roslaunch sbus_serial sbus_cmd_vel.launch
 ```
 
