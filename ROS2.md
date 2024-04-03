@@ -63,7 +63,7 @@ bool frame_lost
 #### Fields
 * `header`: standard ROS message header. `frame_id` is not used.
 * `rawChannels`: array of 16 channels raw values. The raw values are the 11 bit values sent on the SBUS. (See the section on Calibration to find your TX/RX min and max values.)
-* `mappedChannels': array of 16 channels where the raw values have been mapped to a user-defined range using the `outMinValue` and `outMaxValue` parameters.
+* `mappedChannels`: array of 16 channels where the raw values have been mapped to a user-defined range using the `outMinValue` and `outMaxValue` parameters.
 * `failsafe`: Boolean containing the failsafe flag from SBUS. If this is `true` it usually means that the transmitter has been switched off (or moved out of range).
 * `frame_lost`: Boolean containing the frame-lost flag from SBUS. Dropped frames indicate poor radio connection.
 
