@@ -20,7 +20,7 @@ Read their [Wiki](https://github.com/uzh-rpg/rpg_quadrotor_control/wiki) – it 
 
 This project is tested on the following setup:
 
-* **OS:** Ubuntu 22.04.4
+* **OS:** Ubuntu 22.04
 * **ROS:** Humble Hawksbill
 
 ## Hardware and wiring
